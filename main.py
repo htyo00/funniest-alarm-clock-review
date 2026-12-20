@@ -1,4 +1,4 @@
-"""Funniest One-Line Alarm Clock Review entry.
+"""Funniest One-Line Alarm Clock Review entry (QC rechecked).
 
 Writes one line (111 characters, under the 140-character gate) to
 /output/entry.txt: a five-star review in which the reviewer's dreams
